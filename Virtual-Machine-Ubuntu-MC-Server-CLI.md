@@ -1,5 +1,7 @@
 Welcome to the VMLabs wiki!
 
+Remember credentials, IP address and enable SSH when doing the Ubuntu Server initial startup.
+
 ## Windows 10/Host machine
 
 On Host connect to the VM with Power Shell Admin.
