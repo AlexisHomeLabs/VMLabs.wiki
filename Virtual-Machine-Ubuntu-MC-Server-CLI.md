@@ -1,7 +1,6 @@
 Welcome to the VMLabs wiki!
 
-# Ubuntu MC Server CLI
-
+## Windows 10/Host machine
 
 On Host connect to the VM with Power Shell Admin.
 
