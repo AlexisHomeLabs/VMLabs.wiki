@@ -1,0 +1,1 @@
+Will provide my personal and simplified version of my process through projects. 
