@@ -49,4 +49,4 @@ server will start now
 
 ![Capture](https://user-images.githubusercontent.com/101372740/157812828-c74ec7e4-8291-444d-a150-44dc0e256d02.PNG)
 
-### You will have to use the "java -Xmx1024M -Xms1024M -jar minecraft_server.1.18.2.jar nogui" command each time to start the server, if you find another command let me know. 
+ You will have to use the "java -Xmx1024M -Xms1024M -jar minecraft_server.1.18.2.jar nogui" command each time to start the server, if you find another command let me know. 
